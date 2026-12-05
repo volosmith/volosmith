@@ -11,9 +11,9 @@ I architect and ship production web platforms, agentic AI workflows, and high-cr
 
 | Project | Focus | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
+| **[`wikipedia-market-research-skill`](https://github.com/volosmith/wikipedia-market-research-skill)** | AI / Data CLI | Automated market research pipeline generating structured PDF & chart reports | `Python` `CLI` `Data Viz` |
 | **[`css-atomic-snippets`](https://github.com/volosmith/css-atomic-snippets)** | UI Systems | Zero-dependency W3C 2026–2027 CSS primitives (`@layer`, `linear()` springs, scroll-driven 3D) + interactive lab | `Modern CSS` `Vanilla JS` |
 | **[`arrakis-focus-tracker`](https://github.com/volosmith/arrakis-focus-tracker)** | Product / Extension | Local-first Chrome MV3 extension with active learning detection & Pomodoro timer | `JavaScript` `Chrome MV3` |
-| **[`wikipedia-market-research-skill`](https://github.com/volosmith/wikipedia-market-research-skill)** | AI / Data CLI | Automated market research pipeline generating structured PDF & chart reports | `Python` `CLI` `Data Viz` |
 
 ---
 
