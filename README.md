@@ -1,7 +1,7 @@
 ### Hi, I'm Ivan Volos — Full-Stack & AI Product Engineer
 
 I architect and ship production web platforms, agentic AI workflows, and high-craft interfaces.  
-**5+ years** of commercial engineering across **FinTech, Web3, OOH/DOOH AdTech, and EdTech** — alongside PhD research in computational geodynamics and university teaching in database systems at Lviv Polytechnic.
+**5+ years** of commercial engineering across **FinTech, Web3, AdTech, and EdTech** — alongside PhD research in computational geodynamics and university teaching in database systems at Lviv Polytechnic.
 
 <sub>🇺🇦 **Українською:** Full-Stack та AI Product інженер (5+ років досвіду). Будую масштабовані вебплатформи, агентні AI-воркфлоу та вивірені інтерфейси. Поєдную комерційну розробку з аспірантурою та викладанням баз даних у Львівській політехніці.</sub>
 
