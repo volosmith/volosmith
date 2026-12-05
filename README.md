@@ -26,7 +26,7 @@ Full-Stack та AI Product інженер із 5+ роками комерцій�
 
 ### Engineering Focus & Commercial Footprint
 
-- **Full-Stack Product Architecture:** Designed multi-dashboard SaaS platforms — including a AdTech dashboard marketplace and a Web3 SaaS platform with smart-contract integrations (Ethereum, Polygon, BNB).
+- **Full-Stack Product Architecture:** Designed multi-dashboard SaaS platforms — including an AdTech dashboard marketplace and a Web3 SaaS platform with smart-contract integrations (Ethereum, Polygon, BNB).
 - **AI Product & Agentic Workflows:** Production automation pipelines (human-in-the-loop content/media systems, R&D on Google Vertex AI, LangChain/LangGraph, n8n, OpenRouter, local Whisper/audio pipelines).
 - **Core Stack:** `TypeScript` · `React` · `Angular` · `Next.js` · `Node.js / Express` · `Python / FastAPI` · `PostgreSQL` · `MongoDB` · `REST & GraphQL` · `Docker` · `AWS / GCP`
 - **Academic & Scientific Computing:** Spherical harmonic modeling of global geodynamics (`Python`, `NumPy`, `SciPy`, `pyshtools`) & teaching Relational / NoSQL Database Organization.
@@ -35,4 +35,4 @@ Full-Stack та AI Product інженер із 5+ роками комерцій�
 
 ### Elsewhere
 
-[**LinkedIn**](https://www.linkedin.com/in/volos-ivan-work/) · [**YouTube (`@ivan-volos-code`)**](https://www.youtube.com/@ivan-volos-code) · [**Email**](mailto:volos.work+gh@gmail.com) · Based in **Lviv, Ukraine** (UTC+2) — open to remote/hybrid engineering & FDE & AI product roles.
+[**LinkedIn**](https://www.linkedin.com/in/volos-ivan-work/) · [**YouTube (`@ivan-volos-code`)**](https://www.youtube.com/@ivan-volos-code) · [**Email**](mailto:volos.work+gh@gmail.com) · Based in **Lviv, Ukraine** (UTC+2) — open to remote/hybrid Full-Stack, FDE & AI Product roles. Providing SWE system design, mentorship and tech edu services.
